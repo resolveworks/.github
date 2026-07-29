@@ -1,13 +1,5 @@
-We build systems that work with people, not replace them. We make complexity look simple.
+**Resolve** is Johan Schuijt's software and data practice. Fifteen-plus years of building for organizations that do work that matters. Think Journalism, accountability and open-data.
 
-### What we do
+Currently: [PoliLoom](https://loom.everypolitician.org) for [OpenSanctions](https://www.opensanctions.org/). Structuring politicians' data across languages, with every extracted fact linked back to its source. [The devlog](https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121) shows the dead ends too.
 
-We help ethical projects leverage modern technology to create practical tools that amplify what teams already do well.
-
-### How we think
-
-Tech should be a tool, not a replacement. We build systems that respect the humans using them. Transparency matters. Process matters. And often the best solution is the boring one that just works.
-
-### Got a challenge?
-
-Messy data? Wondering if we can help? [Let's talk](mailto:johan@resolve.works).
+Writing and talks at [resolve.works](https://resolve.works) · [johan@resolve.works](mailto:johan@resolve.works)
