@@ -1,5 +1,21 @@
-**Resolve** is Johan Schuijt's software and data practice. Fifteen-plus years of building for organizations that do work that matters. Think Journalism, accountability and open-data.
+# [Resolve.](https://resolve.works/)
 
-Currently: [PoliLoom](https://loom.everypolitician.org) for [OpenSanctions](https://www.opensanctions.org/). Structuring politicians' data across languages, with every extracted fact linked back to its source. [The devlog](https://discuss.opensanctions.org/t/poliloom-loom-for-weaving-politicians-data/121) shows the dead ends too.
+We’re [Ada Homolova and Johan Schuijt](https://resolve.works/people/), partners at
+Resolve. We run a small R&D unit in the mountains of Austria. Ada is a data
+journalist and trainer. Johan is a research and development engineer.
 
-Writing and talks at [resolve.works](https://resolve.works) · [johan@resolve.works](mailto:johan@resolve.works)
+**Who was in office when a contract was signed?**<br>
+We built [EveryPolitician](https://everypolitician.org/) with OpenSanctions so you
+can look up who held a particular office on that date and check the sources yourself.
+
+**Who checks your numbers when you’re the only data journalist in the newsroom?**<br>
+[Data Frosch](https://datafrosch.fun/) brings journalists across Europe together
+to compare notes and learn from each other.
+
+**Where do you start when a single freedom of information request lands you with
+10,000 pages?**<br>
+We’re building [Insight](https://github.com/resolveworks/insight) so journalists
+can explore those documents together and trace answers back to the original passages.
+
+**What are you working on?**<br>
+Tell us what you’re trying to figure out: [hello@resolve.works](mailto:hello@resolve.works)
